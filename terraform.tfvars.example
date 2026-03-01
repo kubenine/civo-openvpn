@@ -1,0 +1,17 @@
+# terraform.tfvars.example
+# Copy to terraform.tfvars and adjust values for your setup:
+#   cp terraform.tfvars.example terraform.tfvars
+#
+# Set your Civo API token as an environment variable (never commit it):
+#   export CIVO_TOKEN="your-civo-api-token"
+
+# Optional overrides (defaults shown)
+server_name          = "openvpn-server"
+region               = "MUM1"           # LON1, NYC1, FRA1, PHX1, MUM1
+instance_size        = "g4s.xsmall"
+ssh_public_key_path  = "~/.ssh/id_rsa.pub"
+ssh_private_key_path = "~/.ssh/id_rsa"
+vpn_port             = 1194
+vpn_protocol         = "udp"            # udp (recommended) or tcp
+dns_provider         = "cloudflare"     # cloudflare, google, adguard, quad9, etc.
+client_name          = "client"

@@ -1,0 +1,12 @@
+# Terraform state — contains sensitive data, never commit
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Local variable overrides — contains your API token path and personal settings
+terraform.tfvars
+
+# Generated VPN client profile
+*.ovpn
+
+# .terraform.lock.hcl is intentionally NOT excluded — commit it to pin provider versions
